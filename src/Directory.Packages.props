@@ -7,7 +7,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
-    <PackageVersion Include="Cake.Bridge.DependencyInjection" Version="2026.11.12.920" />
+    <PackageVersion Include="Cake.Bridge.DependencyInjection" Version="2026.12.9.968" />
     <PackageVersion Include="Cake.Common" Version="7.0.0" />
     <PackageVersion Include="Cake.Testing" Version="7.0.0" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
